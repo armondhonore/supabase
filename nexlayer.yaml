@@ -2,7 +2,7 @@ application:
   name: supabase
   pods:
   - name: app
-    image: supabase/studio:latest
+    image: mirror.gcr.io/supabase/studio:latest
     path: /
     servicePorts:
     - 3000
