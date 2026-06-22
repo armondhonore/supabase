@@ -1,0 +1,11 @@
+application:
+  name: supabase
+  pods:
+  - name: app
+    image: supabase/studio:latest
+    path: /
+    servicePorts:
+    - 3000
+    vars:
+      STUDIO_PG_META_URL: "http://app.pod:8080"
+      SUPABASE_URL: "https://relaxed-weasel-supabase.cloud.nexlayer.ai"
